@@ -1,6 +1,6 @@
 ttstation feed
-firmware=1.9 https://gme.anime.cz/gme/ttstation-1.9.bin 909312 7f241ce1
-recovery=1.9
+firmware=1.10 https://gme.anime.cz/gme/ttstation-1.10.bin 909312 72814534
+recovery=1.10
 # For all stations that have this address as "Feed address". What is given here can't be changed on their page.
 # Take the # away to give it:
 #catalog=http://example.com/gme/updater.csv
