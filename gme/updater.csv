@@ -1,7 +1,7 @@
 CSV file version,Firmware version,Firmware checksum,Firmware download address,Firmware size
 26092403,7EE003,1252656925,https://gme.anime.cz/gme/Update7EE_003.upd,13177594
 Items._id,Items._version,Items._url,Items._fileName,Items._fileSize
-0,999999.9,https://gme.anime.cz/gme/ttstation-1.8.bin,zc-p20217_ota,909312
+0,999999.9,https://gme.anime.cz/gme/ttstation-1.9.bin,zc-p20217_ota,909312
 900,26120815,https://pub-09209f82aea043dca44a24cbfe663d1e.r2.dev/900_A_Z_Modern_World.gme,A_Z_Modern_World,95679892
 901,26122821,https://pub-09209f82aea043dca44a24cbfe663d1e.r2.dev/901_A_Z_Stories.gme,A_Z_Stories,268175356
 902,26122821,https://pub-09209f82aea043dca44a24cbfe663d1e.r2.dev/902_A_Z_A_Little_Princess.gme,A_Z_A_Little_Princess,143125712
