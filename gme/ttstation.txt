@@ -4,14 +4,15 @@ recovery=1.12
 # For all stations that have this address as "Feed address". What is given here can't be changed on their page.
 # Take the # away to give it:
 #catalog=http://example.com/gme/updater.csv
-#books=all
-#delete=1
-#newer=replace
+books=all
+delete=1
+newer=replace
 # The pens: maximum volume in percent, volume when switched on, a book that opens by itself,
 # minutes until an unused pen switches off, and how many minutes before that it asks (0: never)
-#volume_max=80
-#volume_start=3
-#autostart=920
-#off_after=11
-#off_warning=1
-#debug=0
+volume_max=100
+volume_start=3
+# (nothing after autostart= : as it is on the pen)
+autostart=
+off_after=11
+off_warning=0
+debug=0
